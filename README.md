@@ -1,0 +1,1 @@
+ejemplo comunicación maestro-esclavo de dos micros por SPI -> ESP32 Maestro (Micropython) -- STM32 Nucleo 401 Esclavo con Arduino-FreeRtos ademas por el bus SPI se lee la temperatura de un sensor de temperatura tipo Termocupla con el módulo Max6675
